@@ -5,3 +5,4 @@ It's Haskellin' time.
 | [1](day01) | Data Structure, Sorting |         |
 | [2](day02) | Math                    |         |
 | [3](day03) | 2D Array, Brute Force   |         |
+| [4](day04) | Brute Force             |         |
